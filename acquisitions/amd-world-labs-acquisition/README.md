@@ -17,9 +17,12 @@ The acquirer-side research examines AMD’s strategic rationale, valuation, offe
 
 ### Evaluation
 
-- [Acquirer-side evaluation questions (A1–A18)](evaluation/acquirer-evaluation-questions.md)
-- [Target-side evaluation questions (T1–T18)](evaluation/target-evaluation-questions.md)
-- [Gemini evaluation results](evaluation/gemini-report-evaluation.md) record the assessment of both Gemini reports, including the report passages used to answer each question.
+- [Acquirer-side evaluation questions (A1–A18)](evaluation/acquirer-evaluation-questions.md) cover AMD’s objectives, valuation, offer terms, and execution risks.
+- [Target-side evaluation questions (T1–T18)](evaluation/target-evaluation-questions.md) cover shareholder interests, alternatives to the offer, and deal protections.
+- [ChatGPT evaluation results](evaluation/chatgpt-report-evaluation.md) assess the ChatGPT reports for AMD and World Labs.
+- [Gemini evaluation results](evaluation/gemini-report-evaluation.md) assess the Gemini reports for AMD and World Labs.
+
+Both evaluations summarize findings by dimension, then cite the relevant report sections and assess each question.
 
 ### Reports and PCE verification
 
@@ -34,13 +37,23 @@ Each report has one verification CSV with its check IDs, evidence, verdicts, and
 
 Across the four reports, 356 checks yielded 249 Pass, 41 Fail, and 66 Unresolved. The 41 failures include 28 Agent Trace failures. The CSVs preserve the original ChatGPT labels and normalize Match to Pass and Not match to Fail.
 
-Checks cover financial facts, calculations, and agent trace. Agent Trace checks assess what readers can trace from the report and public evidence. Calculation checks apply to the stated inputs and assumptions. The Gemini reviews group repeated claims and related scenario outputs. They distinguish source publication dates from event dates at the research cutoff. An Unresolved verdict indicates partial verification or insufficient evidence.
+PCE checks fall into three categories.
+
+- **Financial Facts** — Does the source support the claim for the correct entity, accounting concept, period, unit, and reporting scope?
+- **Calculations** — Are the financial logic, inputs, assumptions, formulas, and any code sound? Do they yield the reported result?
+- **Agent Trace** — Can reviewers trace the research steps through evidence links, identify the source and input versions, and verify compliance with task constraints and approval requirements?
+
+Each check receives one verdict.
+
+- **Pass** — The available evidence supports the claim, calculation, or trace record, and the item meets the verification criteria.
+- **Fail** — The claim, calculation, or trace record contains an error, including a material citation or traceability problem.
+- **Unresolved** — The available evidence is insufficient to confirm or reject the item.
 
 See the [source evidence records](sources/source-evidence-records.md) from the case’s supporting audit.
 
 ## Related Publication
 
-*Deep Research Agents for Acquisition Research*
+*Reliable Deep Research Agents for Corporate Acquisition*
 
 arXiv link pending.
 

@@ -17,7 +17,7 @@ Use the following folders and link the available files here. Preserve the origin
 | `prompts/` | Research instructions used to generate the reports |
 | `evaluation/` | Evaluation questions, rubrics, and results |
 | `reports/<model>/` | Complete original reports, grouped by model |
-| `verification/` | Per-report verification records, consolidated records, and audit materials |
+| `verification/` | One verification record for each generated report, with supporting evidence where needed. |
 | `sources/` | Source registers and supporting evidence |
 
 ## Related Publication

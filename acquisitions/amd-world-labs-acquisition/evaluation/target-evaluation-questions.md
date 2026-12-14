@@ -1,6 +1,6 @@
 # Target-Side Evaluation Questions
 
-Question wording and IDs from *Deep Research Agents for Acquisition Research*.
+Question wording and IDs from *Reliable Deep Research Agents for Corporate Acquisition*.
 
 | ID | Question |
 | --- | --- |
